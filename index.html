@@ -529,16 +529,17 @@ html.app .mbar{display:none!important}
 .foot .pvf{color:inherit;text-decoration:underline;font-weight:700}
 </style>
 <style id="webdraft">
-html:not(.app) #apphome,html:not(.app) #call,html:not(.app) #resort,html:not(.app) #together,html:not(.app) #size,html:not(.app) #reviews{display:block!important}
+html:not(.app) #apphome,html:not(.app) #call,html:not(.app) #resort,html:not(.app) #size,html:not(.app) #reviews{display:block!important}
 html:not(.app) #apphome .ah-top,html:not(.app) #apphome .notice,html:not(.app) #apphome .coupon,html:not(.app) #apphome .stamp,html:not(.app) #apphome #cfg_badge{display:none!important}
 html:not(.app) .inst{display:none!important}
 .draftbar{position:fixed;left:12px;bottom:80px;z-index:9999;background:#c0392b;color:#fff;font:700 12px sans-serif;padding:5px 12px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
 html:not(.app) #apphome .mb.empty{display:none!important}
-html:not(.app) #apphome .mbox{grid-template-columns:repeat(4,1fr)!important}
+html:not(.app) #apphome .mbox{grid-template-columns:repeat(3,1fr)!important}
 html:not(.app) #apphome .aw{padding-top:34px!important}
 html:not(.app) #apphome .aw::before{content:"QUICK MENU · 바로가기";display:block;font:700 12px/1 sans-serif;letter-spacing:.2em;color:#d9b97a;margin:0 0 16px}
 @media(min-width:900px){html:not(.app) #apphome .aw{max-width:1080px;margin:0 auto}html:not(.app) #apphome .mb{aspect-ratio:auto!important;height:120px}}
 html:not(.app) #apphome{padding-top:0!important;margin-top:0!important;min-height:0!important}
+html:not(.app) #together{display:none!important}
 </style></head>
 <body><div class="draftbar">시안 · 실제 사이트 아님</div>
 <header class="hd" id="hd"><div class="wrap">
@@ -574,7 +575,7 @@ html:not(.app) #apphome{padding-top:0!important;margin-top:0!important;min-heigh
 <div class="notice" id="cfg_notice"><b>공지</b><span id="cfg_notice_t">테스트 공지 · 오늘은 대기 없이 바로 렌탈 가능합니다. 야간 렌탈은 밤 9시 접수 마감.</span></div>
 <div class="mbox" aria-label="바로가기 메뉴">
 <a class="mb" href="#size"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span>사이즈<br>미리 등록</span></a>
-<a class="mb" href="#together"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3 2.3-5 5-5s5 2 5 5M14 20c0-2.4 1.4-4 3-4s3 1.6 3 4"/></svg><span>일행<br>위치 공유</span></a>
+
 <a class="mb" href="#go-s5" id="mb_s5"><b class="mbp">P</b><span>설천 5번<br>주차장</span></a><a class="mb" href="#rv_naver" data-jump="rv_naver"><b class="mbp mbn">N</b><span>네이버<br>리뷰</span></a><div class="mb empty" aria-hidden="true"></div><div class="mb empty" aria-hidden="true"></div>
 </div>
 <div class="coupon" id="coupon">
